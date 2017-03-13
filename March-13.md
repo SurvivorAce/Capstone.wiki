@@ -1,1 +1,1 @@
-player is controllable with the WASD move buttons
+player is controllable with the WASD move buttons. Camera also follows player
