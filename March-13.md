@@ -1,0 +1,1 @@
+player is controllable with the WASD move buttons
