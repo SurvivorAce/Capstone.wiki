@@ -1,0 +1,1 @@
+Character falls and collision works with the floor. Added a second character
